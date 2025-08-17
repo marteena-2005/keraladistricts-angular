@@ -1,0 +1,14 @@
+nav{
+    display:flex;
+    background-color: blueviolet;
+    
+    padding:10px;
+    justify-content: space-around;
+   
+
+}
+
+li{
+color:white;
+ list-style: none;
+}
